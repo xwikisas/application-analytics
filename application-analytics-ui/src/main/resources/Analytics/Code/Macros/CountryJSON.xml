@@ -99,7 +99,7 @@
       'visits' :  $currentEntry.get('nb_visits').asText(),
       'userActions': $currentEntry.get('nb_actions').asText(),
       'timeSpent': $time,
-      'rowEvolution' : $actions
+      'actions' : $actions
     }))
   #end
   #jsonResponse($results)

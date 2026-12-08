@@ -248,7 +248,7 @@ rendering.macro.webBrowserLanguage.startDate=Start date
 rendering.macro.webBrowserLanguage.endDate=End date
 
 ## Country
-analytics.country.header.rowEvolution=Evolution
+analytics.country.header.actions=Actions
 analytics.country.header.country=Language
 analytics.country.header.country.hint=The name of the country.
 analytics.country.header.timeSpent=Time spent
