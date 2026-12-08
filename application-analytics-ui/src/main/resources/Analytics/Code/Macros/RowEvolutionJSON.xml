@@ -93,7 +93,8 @@
     #set ($discard = $parameters.put('method', 'UserLanguage.getLanguage'))
 #elseif ($request.macroName == 'Country')
     #set ($discard = $parameters.put('segment', $request.rowIdentifier))
-    #set ($discard = $parameters.put('method', 'UserLanguage.getLanguage'))
+    #set ($discard = $parameters.put('method', 'UserCountry.getCountry'))
+    #set ($discard = $filters.put('segment', $request.rowIdentifier))
 #end
 #set ($analyticsResult = $services.analytics.makeRequest($parameters, $filters, 'RowEvolution'))
 #jsonResponse($analyticsResult)
