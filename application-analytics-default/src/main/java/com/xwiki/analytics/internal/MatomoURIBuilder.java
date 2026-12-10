@@ -37,7 +37,7 @@ import javax.ws.rs.core.UriBuilder;
  * decode them once more and, for instance, an encoded {@code ,} or {@code ;} would become a segment operator.
  *
  * @version $Id$
- * @since 1.3.4
+ * @since 1.4.0
  */
 public final class MatomoURIBuilder
 {
